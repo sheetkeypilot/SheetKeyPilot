@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "plan": {
+    "sheet": "Plan",
+    "header_row": 1,
+    "columns": {
+      "id": "Vehicle",
+      "date": "Date",
+      "shift": "Shift",
+      "unit": "Unit"
+    }
+  },
+  "actual": {
+    "sheet": "Actual",
+    "header_row": 1,
+    "columns": {
+      "id": "Vehicle ID",
+      "date": "Work date",
+      "shift": "Shift",
+      "unit": "Unit",
+      "status": "Status"
+    }
+  },
+  "keys": [
+    {
+      "field": "id",
+      "type": "id"
+    },
+    {
+      "field": "date",
+      "type": "date"
+    },
+    {
+      "field": "shift",
+      "type": "shift"
+    }
+  ],
+  "compare_fields": [
+    "unit"
+  ],
+  "date_formats": [
+    "%Y-%m-%d",
+    "%d.%m.%Y"
+  ],
+  "plan_night_date": "start",
+  "actual_night_date": "start",
+  "shift_aliases": {
+    "day": [
+      "day",
+      "день",
+      "дневная"
+    ],
+    "night": [
+      "night",
+      "ночь",
+      "ночная"
+    ]
+  },
+  "status_field": "status",
+  "actual_present": [
+    "present",
+    "worked",
+    "выход",
+    "работал"
+  ],
+  "actual_no_show": [
+    "no-show",
+    "невыход",
+    "не вышел"
+  ]
+}

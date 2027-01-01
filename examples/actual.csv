@@ -1,0 +1,7 @@
+﻿Vehicle ID,Work date,Shift,Unit,Status
+VEH-005,02.01.2027,day,Demo B,worked
+VEH-002,02.01.2027,day,Demo A,невыход
+0001,02.01.2027,день,Demo A,present
+VEH-007,02.01.2027,day,Demo A,worked
+VEH-004,02.01.2027,ночь,Demo A,worked
+VEH-006,02.01.2027,day,Demo A,pending
